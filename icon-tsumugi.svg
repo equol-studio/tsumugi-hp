@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Equol Studio ライター「紬」プロフィールアイコン（＝×つ・下線短め）</title>
+  <desc>濃い墨緑の背景に、生成り色のイコール記号。上の線は長く、下の線は左側を短くして「つ」の書き終わりのフックを想起。右側をセージ色の細い曲線がつなぐ。</desc>
+
+  <rect x="0" y="0" width="512" height="512" fill="#2E3A34"/>
+
+  <!-- 「つ」の細い連結カーブ（右側・控えめ） -->
+  <path d="M318 210 C375 222 375 288 318 300"
+        fill="none" stroke="#9BBBA9" stroke-width="15" stroke-linecap="round"/>
+
+  <!-- 上の線（長い） -->
+  <rect x="161" y="193" width="174" height="34" rx="17" fill="#F4F1EC"/>
+  <!-- 下の線（左を短く＝「つ」のフック寄り） -->
+  <rect x="197" y="283" width="138" height="34" rx="17" fill="#F4F1EC"/>
+</svg>
